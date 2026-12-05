@@ -325,7 +325,7 @@ if (!apiKey || !projectId) {
 > `Cache` and `Public/Cache/Tag` are committed on purpose. They are what keeps a
 > cold build inside the GitHub rate limit.
 
-## Contributing&#x2001;🤝
+## Contributing&#x2001;🫱🏻‍🫲🏿
 
 See
 [CONTRIBUTING.md](https://github.com/CodeEditorLand/StatusWebSite/tree/Current/CONTRIBUTING.md)
